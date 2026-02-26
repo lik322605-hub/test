@@ -1,0 +1,5 @@
+{
+  "name": "AI 訂單價格計算器",
+  "description": "自動分析訂單文字並計算總價，支援多種產品與自定義價格表。",
+  "requestFramePermissions": []
+}
